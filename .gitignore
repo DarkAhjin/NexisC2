@@ -1,0 +1,45 @@
+# Ignore ALL source code - only README and assets for now
+src/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+*.db
+
+# Node
+node_modules/
+dist/
+build/
+
+# .NET
+bin/
+obj/
+*.exe
+*.dll
+
+# Go
+*.exe
+go.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Keep these files
+!README.md
+!LICENSE
+!assets/
+!assets/**
+!.gitignore
